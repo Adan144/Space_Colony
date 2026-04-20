@@ -6,28 +6,47 @@
     android:orientation="vertical"
     android:padding="24dp">
 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Space Colony"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="8dp"/>
+
+    <!-- ADDED: live crew count summary, updated in onResume -->
+    <TextView
+        android:id="@+id/tvSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:paddingBottom="24dp"
+        android:text="Quarters: 0  |  Simulator: 0  |  Mission Control: 0"/>
+
     <Button
         android:id="@+id/btnRecruit"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Recruit Crew" />
+        android:text="Recruit Crew"/>
 
     <Button
         android:id="@+id/btnQuarters"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Quarters" />
+        android:text="Quarters"/>
 
     <Button
         android:id="@+id/btnSimulator"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Simulator" />
+        android:text="Simulator"/>
 
     <Button
         android:id="@+id/btnMission"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Mission Control" />
+        android:text="Mission Control"/>
 
 </LinearLayout>
